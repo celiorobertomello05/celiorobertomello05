@@ -40,22 +40,20 @@ Em paralelo, construo minha carreira em desenvolvimento de software. Conhecer a 
 
 <p align="center">
   <a href="https://github.com/celiorobertomello05/sos-estudante">
-    <img alt="sos-estudante" src="https://github-stats-extended.vercel.app/api/pin/?username=celiorobertomello05&repo=sos-estudante&bg_color=0D1117&title_color=00C8F0&icon_color=6B3FE0&text_color=C9D1D9&border_color=1F6FE5" />
+    <img align="top" alt="sos-estudante" src="https://github-stats-extended.vercel.app/api/pin/?username=celiorobertomello05&repo=sos-estudante&bg_color=0D1117&title_color=00C8F0&icon_color=6B3FE0&text_color=C9D1D9&border_color=1F6FE5" />
   </a>
   <a href="https://github.com/celiorobertomello05/DesenvolvimentoAplicacoes">
-    <img alt="DesenvolvimentoAplicacoes" src="https://github-stats-extended.vercel.app/api/pin/?username=celiorobertomello05&repo=DesenvolvimentoAplicacoes&bg_color=0D1117&title_color=00C8F0&icon_color=6B3FE0&text_color=C9D1D9&border_color=1F6FE5" />
+    <img align="top" alt="DesenvolvimentoAplicacoes" src="https://github-stats-extended.vercel.app/api/pin/?username=celiorobertomello05&repo=DesenvolvimentoAplicacoes&bg_color=0D1117&title_color=00C8F0&icon_color=6B3FE0&text_color=C9D1D9&border_color=1F6FE5" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/celiorobertomello05/tatunix-pro-app">
-    <img alt="tatunix-pro-app" src="https://github-stats-extended.vercel.app/api/pin/?username=celiorobertomello05&repo=tatunix-pro-app&bg_color=0D1117&title_color=00C8F0&icon_color=6B3FE0&text_color=C9D1D9&border_color=1F6FE5" />
+    <img align="top" alt="tatunix-pro-app" src="https://github-stats-extended.vercel.app/api/pin/?username=celiorobertomello05&repo=tatunix-pro-app&bg_color=0D1117&title_color=00C8F0&icon_color=6B3FE0&text_color=C9D1D9&border_color=1F6FE5" />
   </a>
-</p>
 
-<p align="center">
   <a href="https://github.com/celiorobertomello05/projeto_em_python-">
-    <img alt="projeto_em_python" src="https://github-stats-extended.vercel.app/api/pin/?username=celiorobertomello05&repo=projeto_em_python-&bg_color=0D1117&title_color=00C8F0&icon_color=6B3FE0&text_color=C9D1D9&border_color=1F6FE5" />
+    <img align="top" alt="projeto_em_python" src="https://github-stats-extended.vercel.app/api/pin/?username=celiorobertomello05&repo=projeto_em_python-&bg_color=0D1117&title_color=00C8F0&icon_color=6B3FE0&text_color=C9D1D9&border_color=1F6FE5" />
   </a>
 </p>
 
